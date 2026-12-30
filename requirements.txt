@@ -1,0 +1,6 @@
+requests
+pandas
+pydantic
+streamlit
+plotly
+dotenv
